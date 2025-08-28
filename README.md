@@ -1,5 +1,5 @@
 
-# 📄 AI Document Summarizer & Q&A (Free, Polished UI)
+# 📄 AI Document Summarizer & Q&A (DocuMind-DMD)
 
 A modern Streamlit app to upload or paste documents, summarize them, and ask questions — powered by **free Hugging Face models**.
 
